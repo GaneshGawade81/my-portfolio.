@@ -1,0 +1,167 @@
+
+/* CERTIFICATIONS SECTION */
+.certifications-section {
+  padding: 90px 8%;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.certifications-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.certifications-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.certifications-heading h2 {
+  font-size: 38px;
+  margin: 12px 0;
+  color: var(--text-color);
+}
+
+.certifications-heading p {
+  color: var(--muted-text);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.certificate-card {
+  padding: 28px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--card-bg);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-color);
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.1);
+}
+
+.certificate-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.certificate-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-color);
+  background: rgba(56, 189, 248, 0.15);
+  border-radius: 12px;
+}
+
+.certificate-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #16a34a;
+  font-size: 13px;
+}
+
+.certificate-content h3 {
+  font-size: 21px;
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+
+.certificate-content h4 {
+  color: var(--accent-color);
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.certificate-content p {
+  color: var(--muted-text);
+  line-height: 1.7;
+  font-size: 14px;
+  min-height: 72px;
+}
+
+.certificate-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.certificate-skills span {
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent-color);
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.certificate-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--accent-color);
+  color: var(--bg-color);
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.certificate-button:hover {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+.certificate-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted-text);
+  font-size: 13px;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 768px) {
+  .certifications-section {
+    padding: 65px 5%;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certifications-heading h2 {
+    font-size: 30px;
+  }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  .certificate-card,
+  .certificate-button {
+    transition: none;
+  }
+
+  .certificate-card:hover,
+  .certificate-button:hover {
+    transform: none;
+  }
+}

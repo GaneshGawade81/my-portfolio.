@@ -1,0 +1,151 @@
+
+.experience-section {
+  padding: 90px 8%;
+  background: var(--bg-color, #0f172a);
+  color: var(--text-color, #ffffff);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.experience-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.experience-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-tag {
+  color: var(--accent-color, #38bdf8);
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.experience-heading h2 {
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.experience-heading p {
+  color: var(--muted-text, #94a3b8);
+}
+
+.experience-card {
+  display: flex;
+  gap: 25px;
+  padding: 35px;
+  border: 1px solid var(--border-color, #334155);
+  border-radius: 15px;
+  background: var(--card-bg, #1e293b);
+  color: var(--text-color, #ffffff);
+  transition: transform 0.3s ease,
+              background 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-color, #38bdf8);
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.1);
+}
+
+.experience-icon {
+  min-width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: rgba(56, 189, 248, 0.15);
+  color: var(--accent-color, #38bdf8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.experience-content {
+  flex: 1;
+}
+
+.experience-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #16a34a;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.experience-content h3 {
+  font-size: 25px;
+  margin: 5px 0;
+  color: var(--text-color, #ffffff);
+}
+
+.experience-content h4 {
+  color: var(--accent-color, #38bdf8);
+  font-size: 18px;
+  margin: 8px 0 15px;
+}
+
+.experience-details {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  color: var(--muted-text, #94a3b8);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.experience-details span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.experience-content p {
+  color: var(--muted-text, #cbd5e1);
+  line-height: 1.8;
+}
+
+.experience-content h5 {
+  font-size: 17px;
+  margin: 22px 0 12px;
+  color: var(--text-color, #ffffff);
+}
+
+.experience-content ul {
+  padding-left: 20px;
+  color: var(--muted-text, #cbd5e1);
+  line-height: 2;
+}
+
+.experience-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.experience-tags span {
+  padding: 7px 14px;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent-color, #38bdf8);
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .experience-section {
+    padding: 65px 5%;
+  }
+
+  .experience-card {
+    padding: 22px;
+    flex-direction: column;
+  }
+
+  .experience-heading h2 {
+    font-size: 30px;
+  }
+}
